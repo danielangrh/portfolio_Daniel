@@ -1,0 +1,69 @@
+/* Header */
+header{
+    width:100%;
+    background:#f8f5ef;
+    border-bottom:1px solid #ddd;
+}
+
+.navbar{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+/* Logo */
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    object-fit:cover;
+    border:2px solid #2F4F41;
+}
+
+.logo h2{
+    font-size:30px;
+    font-family:Georgia, serif;
+    margin:0;
+}
+
+/* Menu */
+.menu{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+.menu li a{
+    text-decoration:none;
+    color:#333;
+    font-size:14px;
+    letter-spacing:2px;
+    transition:.3s;
+}
+
+.menu li a:hover{
+    color:#2F4F41;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.profile-img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    object-fit:cover;
+}
